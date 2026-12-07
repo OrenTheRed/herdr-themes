@@ -1,0 +1,147 @@
+{
+  "id": "valencia",
+  "code": "VCF",
+  "name": "Valencia",
+  "short": "VCF",
+  "listTitle": "Los Che",
+  "stadium": "Mestalla",
+  "squadNote": "2026-27 season squad and shirt numbers (as of 2 September 2026), from Wikipedia '2026-27 Valencia CF season' (https://en.wikipedia.org/wiki/2026%E2%80%9327_Valencia_CF_season), read 2026-12-07",
+  "squad": [
+    [
+      "Gayà",
+      14
+    ],
+    [
+      "Dimitrievski",
+      1,
+      "gk"
+    ],
+    [
+      "Pepelu",
+      18
+    ],
+    [
+      "Tárrega",
+      5
+    ],
+    [
+      "Hugo Duro",
+      9
+    ],
+    [
+      "Elliott",
+      10
+    ],
+    [
+      "Javi Guerra",
+      8
+    ],
+    [
+      "Danjuma",
+      7
+    ],
+    [
+      "Rioja",
+      11
+    ],
+    [
+      "Diakhaby",
+      4
+    ],
+    [
+      "Guido Rodríguez",
+      2
+    ],
+    [
+      "Copete",
+      3
+    ],
+    [
+      "Sadiq",
+      6
+    ],
+    [
+      "De Haas",
+      12
+    ],
+    [
+      "Dieng",
+      15
+    ],
+    [
+      "Diego López",
+      16
+    ],
+    [
+      "Raba",
+      19
+    ],
+    [
+      "Foulquier",
+      20
+    ],
+    [
+      "Jesús Vázquez",
+      21
+    ],
+    [
+      "Arnau Martínez",
+      22
+    ],
+    [
+      "Ugrinić",
+      23
+    ],
+    [
+      "Maffeo",
+      24
+    ],
+    [
+      "Satō",
+      39
+    ],
+    [
+      "Rivero",
+      13,
+      "gk"
+    ],
+    [
+      "Van Oevelen",
+      25,
+      "gk"
+    ]
+  ],
+  "colors": {
+    "primary": "#F18E00",
+    "light": "#FFB84D",
+    "accent": "#FFFFFF",
+    "dark": "#0E0E0E",
+    "surface": "#262626",
+    "selection": "#3A3A3A",
+    "foreground": "#F5F5F5"
+  },
+  "kit": {
+    "style": "plain",
+    "a": "#FFFFFF",
+    "b": "#FFFFFF",
+    "collar": "#F18E00",
+    "shorts": "#111111",
+    "number": "#111111",
+    "numberBg": null
+  },
+  "gkKit": {
+    "style": "plain",
+    "a": "#F18E00",
+    "b": "#F18E00",
+    "collar": "#111111",
+    "shorts": "#111111",
+    "number": "#111111",
+    "numberBg": null
+  },
+  "crowd": [
+    "#FFFFFF",
+    "#111111",
+    "#F18E00"
+  ],
+  "words": "es"
+}
