@@ -1,6 +1,6 @@
 # Football themes for Herdr
 
-Your coding agents as football players, for the [Herdr](https://herdr.dev) desktop app. Five teams, each with two layouts: a **classic** Herdr window in the team's colors, and a **stadium** with the whole squad on the pitch.
+Your coding agents as football players, for the [Herdr](https://herdr.dev) desktop app. Six teams, each with two layouts: a **classic** Herdr window in the team's colors, and a **stadium** with the whole squad on the pitch.
 
 ![Argentina stadium](argentina/preview.png)
 
@@ -23,6 +23,7 @@ argentina/
 | [Atletico Madrid](atletico-madrid/) | `ATM`, `ATM-Stadium` | <img src="atletico-madrid/preview.png" width="300"> | <img src="atletico-madrid/preview-classic.png" width="300"> |
 | [Independiente](independiente/) | `CAI`, `CAI-Stadium` | <img src="independiente/preview.png" width="300"> | <img src="independiente/preview-classic.png" width="300"> |
 | [Hapoel Tel Aviv](hapoel-tel-aviv/) | `HTA`, `HTA-Stadium` | <img src="hapoel-tel-aviv/preview.png" width="300"> | <img src="hapoel-tel-aviv/preview-classic.png" width="300"> |
+| [Real Madrid](real-madrid/) | `RMA`, `RMA-Stadium` | screenshot to come | screenshot to come |
 
 ## What it does
 
@@ -76,6 +77,7 @@ The screenshots show a made-up scene of nine fake agents in three spaces (websit
 | Atletico Madrid | 2025-26 | [Wikipedia: 2025-26 Atlético Madrid season](https://en.wikipedia.org/w/index.php?oldid=1380212022) |
 | Independiente | 2026 | [Wikipedia: Club Atlético Independiente](https://en.wikipedia.org/w/index.php?oldid=1384844882), read 2026-11-11 |
 | Hapoel Tel Aviv | 2026 | [Wikipedia: Hapoel Tel Aviv F.C.](https://en.wikipedia.org/w/index.php?oldid=1382708626), read 2026-11-11 |
+| Real Madrid | 2026-27 | [Wikipedia: 2026-27 Real Madrid CF season](https://en.wikipedia.org/wiki/2026%E2%80%9327_Real_Madrid_CF_season), as of 2026-09-02, read 2026-12-07 |
 
 The first player in each list is picked first, the first-choice keeper second. Club keeper kit colors are a style choice, not a specific season's kit.
 
@@ -83,4 +85,4 @@ The first player in each list is picked first, the first-choice keeper second. C
 
 [Apache License 2.0](LICENSE). Includes code modified from the [Herdr desktop app](https://github.com/herdrdev/herdr-app) (Apache-2.0); see [NOTICE](NOTICE).
 
-Unofficial fan project. Not affiliated with, endorsed by or sponsored by AFA, FIFA, Juventus FC, Club Atlético de Madrid, Club Atlético Independiente or Hapoel Tel Aviv FC. Names identify them only; no crests, logos or official kit artwork are included.
+Unofficial fan project. Not affiliated with, endorsed by or sponsored by AFA, FIFA, Juventus FC, Club Atlético de Madrid, Club Atlético Independiente, Hapoel Tel Aviv FC or Real Madrid CF. Names identify them only; no crests, logos or official kit artwork are included.
